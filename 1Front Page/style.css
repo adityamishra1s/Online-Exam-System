@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+     background: linear-gradient(white, blue);
+    height: 100%;
+    width: 100%;
+}
+/* HEADER */
+.heading {
+    background-color: rgb(247, 244, 244);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.heading h1 {
+    color: rgb(21, 20, 20);
+}
+
+/* MENU */
+.heading ul {
+   
+    display: flex;
+    list-style: none;
+}
+
+.heading ul li {
+    margin-left: 20px;
+}
+
+.heading ul li a {
+    color: rgb(214, 18, 18);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.heading ul li a:hover {
+    color: yellow;
+}
+
+/* PAGE */
+.page {
+    text-align: center;
+    height: 88vh;
+   
+}
+
+.page-heading {
+    padding-top: 20vh;
+    font-size: 40px;
+    color: #fff;
+}
+
+.pageLine {
+    padding: 20px 40px;
+    color: #333;
+}
+
+/* BUTTONS */
+.loginButton, .RegBtn {
+    margin: 20px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+.loginButton {
+    background-color: rgb(29, 87, 163);
+    color: white;
+}
+
+.RegBtn {
+    background-color: green;
+    color: white;
+}
+
+.loginButton:hover {
+    background-color: gray;
+}
+
+.RegBtn:hover {
+    background-color: darkgreen;
+}
+
+/* FOOTER */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
